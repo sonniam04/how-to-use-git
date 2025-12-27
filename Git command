@@ -1,0 +1,19 @@
+git init
+
+git add .
+
+git commit -m "Massage"
+
+git branch -M main
+
+git remote add origin https://github.com/sonniam04/portfolio.git
+
+git push -f origin main
+
+------------------------------------
+
+git add .
+
+git commit -m "Massage"
+
+git push -f origin main
